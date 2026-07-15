@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício - Verificador de Voto</title>
+</head>
+<body>
+
+    <script>
+        // 1. Pede a idade do usuário através de um popup (prompt)
+        // Convertemos para número usando o Number() para garantir que a comparação funcione direitinho
+        let idade = Number(prompt("Digite a sua idade:"));
+
+        // 2. Verifica as regras eleitorais usando if e else
+        if (idade >= 18 && idade <= 70) {
+            // Entre 18 e 70 anos (inclusive)
+            document.write("<h1>Voto obrigatório</h1>");
+        } 
+        else if (idade === 16 || idade === 17 || idade > 70) {
+            // Com 16 ou 17 anos, ou acima de 70 anos
+            document.write("<h1>Voto facultativo</h1>");
+        } 
+        else if (idade < 16) {
+            // Menores de 16 anos
+            document.write("<h1>Não pode votar</h1>");
+        } 
+        else {
+            // Caso o usuário digite algo que não seja um número válido
+            document.write("<h1>Idade inválida</h1>");
+        }
+    </script>
+
+</body>
+</html>
